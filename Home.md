@@ -24,4 +24,3 @@ Welcome to the user and developer documentation.
 - Testing
 - V2 Learning System
 - Contributing
-
