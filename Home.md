@@ -2,6 +2,9 @@
 
 Welcome to the user and developer documentation.
 
+Start with the [[Instructions for Use]] for installation, room and zone setup,
+seven-day scheduling, Quick Change, mobile use and safe-testing guidance.
+
 ## Planned user guides
 - Getting Started
 - Adding a Room
@@ -10,7 +13,6 @@ Welcome to the user and developer documentation.
 - Editing a Schedule Point
 - Weekdays, Weekend and Individual Days
 - Copying a Schedule
-- Mobile Quick Control
 - Temporary Holds
 - Permanent Changes
 - Troubleshooting
